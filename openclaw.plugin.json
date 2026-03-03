@@ -1,0 +1,21 @@
+{
+  "id": "alienid-signature-demo",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": { "type": "boolean", "default": true },
+      "ssoBaseUrl": { "type": "string", "default": "https://sso.alien-api.com" },
+      "providerAddress": { "type": "string" },
+      "ownerProfileUrl": { "type": "string", "default": "https://alien.id/legal" },
+      "oidcOrigin": { "type": "string", "default": "http://localhost" },
+      "issuer": { "type": "string" },
+      "pollIntervalMs": { "type": "number", "default": 3000, "minimum": 500 },
+      "pollTimeoutSec": { "type": "number", "default": 300, "minimum": 30 },
+      "openBrowserQr": { "type": "boolean", "default": true },
+      "decorateOutgoingMessages": { "type": "boolean", "default": false },
+      "injectToolResultSignature": { "type": "boolean", "default": true },
+      "verboseConsole": { "type": "boolean", "default": true }
+    }
+  }
+}

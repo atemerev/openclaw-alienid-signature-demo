@@ -1,0 +1,11 @@
+{
+  "name": "@alien/alienid-signature-demo",
+  "version": "0.1.0",
+  "description": "Alien ID SSO + signed action/message provenance demo plugin for OpenClaw",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}
